@@ -89,40 +89,10 @@ images/
  ├── web_interface.png
 ```
 
----
 
-## 🎥 Demo Video
 
-Upload the project demo video to:
 
-* YouTube
-* Google Drive
 
-Then paste the link here.
-
-```text id="n0qx0x"
-Demo Video:
-https://your-video-link
-```
-
----
-
-## 📂 Project Structure
-
-```text id="4d0g1k"
-ESP32-4DOF-Robot-Arm/
-│
-├── code/
-│   └── robot_arm.ino
-│
-├── images/
-│
-├── videos/
-│
-├── circuit_diagram/
-│
-└── README.md
-```
 
 ---
 
@@ -201,6 +171,7 @@ Control the robotic arm using the web interface.
 ## 👨‍💻 Developed By
 
 * Raja K
+* Rakesh Kumar R
 * Electronics and Communication Engineering (ECE)
 
 ---
